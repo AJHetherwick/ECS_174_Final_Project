@@ -1,0 +1,8 @@
+numpy
+scipy
+pillow
+scikit-image
+scikit-learn>=1.3
+joblib
+tqdm
+pycocotools
