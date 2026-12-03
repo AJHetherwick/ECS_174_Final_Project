@@ -88,3 +88,136 @@ Model regimes we have so far:
 - YOLO26s
 - YOLOv11n
 - Luis added some more?
+
+-----------------------------------------
+Notes for meeting 12/3
+
+Run YOLO26s with higher resolution
+make table of results
+
+Our final report should include:
+
+Machine Learning Final Project – Report Structure
+1. Title and Team Information
+- Project title
+- Full names of all team members
+2. Introduction
+Goal: Explain what your project is about and why it matters.
+
+Include:
+- What machine learning problem are you trying to solve?
+- What are you trying to predict, classify, or generate?
+- Why is this problem important or interesting?
+- What is the overall objective of your project?
+Think of this as answering: What are we doing, and why should someone care?
+3. Related Work
+Goal: Discuss existing research related to your project.
+
+Include:
+- Relevant research papers and previous studies.
+- What methods or algorithms have other researchers used?
+- What did previous research discover?
+- How did previous research influence your approach?
+- How does your project relate to or differ from existing work?
+You'll need to cite the research papers you discuss.
+4. Method
+Goal: Explain exactly how your machine learning approach works.
+
+Include:
+- What model(s) or algorithms did you use?
+- What are the inputs and outputs of your model?
+- How does your model work?
+- What objective or loss function did you optimize?
+- Why did you choose this particular approach?
+- What other design decisions did you make?
+You can include mathematical equations or diagrams to explain your methodology.
+5. Experiments and Results
+This is the main technical section of the report. It is divided into three subsections.
+5.1 Dataset and Preparation
+Goal: Explain the data you used and how you prepared it.
+
+Include:
+- Where did your dataset come from? Cite the source.
+- How large is the dataset?
+- What are the input variables/features?
+- What are the target variables or labels?
+- Did you clean or preprocess the data?
+- Did you perform data augmentation?
+- How did you split the data?
+Report your:
+- Training set size
+- Validation set size
+- Testing set size
+Also explain how you prevented data leakage (for example, ensuring preprocessing parameters were learned using only the training data).
+5.2 Experimental Setup and Implementation
+Goal: Explain how you trained and selected your models.
+
+Include:
+- What baseline models did you compare against?
+- How did you select your final model?
+- What optimizer did you use?
+- What learning rate did you use?
+- What batch size did you use?
+- How many training epochs did you run?
+- What random seed did you use?
+Also:
+- Identify any existing code or repositories you reused.
+- Include software versions or Git commits when available.
+- Explain what your team modified, reused, or implemented independently.
+5.3 Results
+Goal: Present your findings and explain what they mean.
+
+Include:
+- What evaluation metrics did you use?
+- Why are those metrics appropriate for your problem?
+- How did your model perform?
+- How does it compare to your baseline?
+- What do the results tell you?
+- Were there any notable errors or limitations?
+You should include tables and/or figures to communicate your results.
+
+For example:
+Model	Accuracy (%)	Macro F1
+Baseline	XX	XX
+Your Model	XX	XX
+
+Make sure you specify which dataset split (training, validation, or testing) these results come from.
+6. Team Member Contributions
+Goal: Explain what each person contributed to the project.
+
+List every team member and their specific responsibilities.
+
+For example:
+Team Member	Contributions
+Member 1	Data cleaning and preprocessing
+Member 2	Model development and training
+Member 3	Evaluation and visualization
+All members	Literature review and report writing
+
+Be specific about individual contributions and identify work completed jointly.
+6.1 External Code and AI Tool Use
+Goal: Disclose any external resources or AI tools used during the project.
+
+Include:
+- External code sources, repositories, or software.
+- Repository versions or commits, when available.
+- What code you reused or modified.
+- Any AI tools used (including ChatGPT).
+- Which model or version you used, if known.
+- What you used the AI tools for.
+Examples of AI assistance to disclose:
+- Brainstorming project ideas.
+- Outlining or editing the report.
+- Writing or debugging code.
+- Interpreting experimental results.
+If you didn't use any external code or AI tools, explicitly state that.
+7. References / Bibliography
+Goal: Provide citations for all external sources used in the report.
+
+Include references for:
+- Research papers.
+- Datasets.
+- Existing code or GitHub repositories.
+- AI tools.
+- Other external resources.
+Use citations throughout the report whenever you reference these sources.
