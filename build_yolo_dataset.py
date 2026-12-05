@@ -20,7 +20,7 @@ from pycocotools.coco import COCO
 
 coco_data_loc = "/content/coco_data"
 YOLO_DIR = "/content/yolo_animals"
-N_TRAIN = 8000
+N_TRAIN = 8000    # Use 8000 for training subset, None for all 24k
 SEED = 42
 
 
